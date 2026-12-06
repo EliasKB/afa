@@ -28,9 +28,9 @@ function App() {
     menuOpen,
     navigateTo,
     revealedSections,
+    setLanguage,
     setMenuOpen,
-    toggleLanguage,
-    toggleTheme,
+    setTheme,
     theme,
   } = useSiteState(defaultVisibleSections);
 
@@ -106,13 +106,14 @@ function App() {
       <Header
         brandLogo={circleLogoLight}
         content={content.header}
+        currentLanguage={language}
         darkBrandLogo={circleLogoDark}
         menuItems={sectionMenuItems}
         menuOpen={menuOpen}
         onNavigate={navigateTo}
-        onToggleLanguage={toggleLanguage}
+        onSetLanguage={setLanguage}
+        onSetTheme={setTheme}
         onToggleMenu={() => setMenuOpen((open) => !open)}
-        onToggleTheme={toggleTheme}
         theme={theme}
       />
 

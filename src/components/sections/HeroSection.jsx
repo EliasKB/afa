@@ -47,6 +47,13 @@ export function HeroSection({ content, emblemSrc, onNavigate }) {
               ))}
             </div>
           </div>
+
+          {content.meetingInfo ? (
+            <div className="hero-meeting">
+              <strong>{content.meetingLabel}</strong>
+              <span>{content.meetingInfo}</span>
+            </div>
+          ) : null}
         </div>
 
         <div className="hero-emblem-shell" aria-hidden="true">

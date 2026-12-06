@@ -13,6 +13,44 @@ body {
   background: #081120;
 }
 
+:root[lang='fa'] body {
+  font-family: var(--font-persian);
+}
+
+:root[lang='fa'] .section-header h2,
+:root[lang='fa'] .chapter-sidebar-rail h2,
+:root[lang='fa'] .footer-brand strong {
+  font-family: var(--font-persian);
+}
+
+/* RTL adjustments */
+:root[dir='rtl'] .header-actions {
+  padding-left: 0;
+  padding-right: 24px;
+  border-left: 0;
+  border-right: 1px solid var(--page-divider);
+}
+
+:root[dir='rtl'] .chapter-sidebar-rail {
+  border-left: 0;
+  border-right: 2px solid color-mix(in srgb, var(--page-accent) 62%, transparent);
+}
+
+:root[dir='rtl'] .section-menu-list button,
+:root[dir='rtl'] .chapter-sidebar-links button,
+:root[dir='rtl'] .footer-link-list button {
+  text-align: right;
+}
+
+:root[dir='rtl'] .language-dropdown {
+  right: auto;
+  left: 0;
+}
+
+:root[dir='rtl'] .language-option {
+  text-align: right;
+}
+
 button,
 input,
 textarea,

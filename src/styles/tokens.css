@@ -1,6 +1,7 @@
 :root {
   color-scheme: dark;
   --font-sans: 'Avenir Next', 'Segoe UI', sans-serif;
+  --font-persian: 'Sahel', 'Tahoma', sans-serif;
   --font-display: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
   --page-ink: #e8f0f6;
   --page-body: #d6e3ec;

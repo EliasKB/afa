@@ -7,6 +7,7 @@
   top: 0;
   z-index: 20;
   padding: 18px 18px 0;
+  direction: ltr;
 }
 
 .header-shell,
@@ -207,7 +208,121 @@
 .header-action {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   min-width: 48px;
+}
+
+.globe-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.language-selector {
+  position: relative;
+}
+
+.language-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 40;
+  min-width: 120px;
+  padding: 8px;
+  border: 1px solid var(--page-border);
+  border-radius: 12px;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--page-panel-strong) 94%, transparent),
+    color-mix(in srgb, var(--page-panel) 96%, transparent)
+  );
+  box-shadow: var(--page-shadow);
+  backdrop-filter: blur(16px);
+}
+
+.language-option {
+  display: block;
+  width: 100%;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--page-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background 140ms ease, color 140ms ease;
+}
+
+.language-option:hover {
+  background: color-mix(in srgb, var(--page-accent) 14%, transparent);
+  color: var(--page-ink);
+}
+
+.language-option.is-active {
+  color: var(--page-accent);
+  font-weight: 600;
+}
+
+.theme-selector {
+  position: relative;
+}
+
+.theme-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.theme-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 40;
+  min-width: 100px;
+  padding: 8px;
+  border: 1px solid var(--page-border);
+  border-radius: 12px;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--page-panel-strong) 94%, transparent),
+    color-mix(in srgb, var(--page-panel) 96%, transparent)
+  );
+  box-shadow: var(--page-shadow);
+  backdrop-filter: blur(16px);
+}
+
+.theme-option {
+  display: block;
+  width: 100%;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--page-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background 140ms ease, color 140ms ease;
+}
+
+.theme-option:hover {
+  background: color-mix(in srgb, var(--page-accent) 14%, transparent);
+  color: var(--page-ink);
+}
+
+.theme-option.is-active {
+  color: var(--page-accent);
+  font-weight: 600;
+}
+
+:root[dir='rtl'] .theme-dropdown {
+  right: auto;
+  left: 0;
+}
+
+:root[dir='rtl'] .theme-option {
+  text-align: right;
 }
 
 .menu-trigger {

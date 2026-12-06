@@ -33,44 +33,35 @@
   color: var(--band-accent);
 }
 
+/* Alternativ 1: Subtila solida färger */
 .band-ocean {
-  --band-fill:
-    radial-gradient(circle at 12% 24%, rgba(24, 95, 157, 0.22), transparent 22%),
-    linear-gradient(90deg, rgba(10, 36, 64, 0.24), rgba(44, 171, 163, 0.12));
-  --band-line: rgba(95, 175, 219, 0.24);
-  --band-accent: #58bfe3;
+  --band-fill: rgba(24, 95, 157, 0.08);
+  --band-line: rgba(95, 175, 219, 0.2);
+  --band-accent: #3a8bc2;
 }
 
 .band-neutral {
-  --band-fill:
-    radial-gradient(circle at 86% 26%, rgba(230, 161, 66, 0.12), transparent 22%),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01));
-  --band-line: rgba(191, 208, 220, 0.16);
-  --band-accent: #ead35d;
+  --band-fill: rgba(245, 243, 240, 0.5);
+  --band-line: rgba(180, 175, 165, 0.2);
+  --band-accent: #8b7355;
 }
 
 .band-sun {
-  --band-fill:
-    radial-gradient(circle at 84% 28%, rgba(242, 164, 58, 0.2), transparent 22%),
-    linear-gradient(90deg, rgba(75, 56, 4, 0.18), rgba(194, 146, 34, 0.1));
-  --band-line: rgba(242, 164, 58, 0.22);
-  --band-accent: #f4b757;
+  --band-fill: rgba(242, 164, 58, 0.06);
+  --band-line: rgba(242, 164, 58, 0.18);
+  --band-accent: #c48a2a;
 }
 
 .band-emerald {
-  --band-fill:
-    radial-gradient(circle at 14% 30%, rgba(67, 195, 179, 0.2), transparent 22%),
-    linear-gradient(90deg, rgba(7, 58, 47, 0.18), rgba(43, 157, 106, 0.08));
-  --band-line: rgba(67, 195, 179, 0.24);
-  --band-accent: #43c3b3;
+  --band-fill: rgba(67, 195, 179, 0.06);
+  --band-line: rgba(67, 195, 179, 0.18);
+  --band-accent: #2a9d8f;
 }
 
 .band-deep {
-  --band-fill:
-    radial-gradient(circle at 84% 34%, rgba(91, 133, 219, 0.18), transparent 24%),
-    linear-gradient(90deg, rgba(10, 26, 56, 0.28), rgba(25, 52, 94, 0.12));
-  --band-line: rgba(91, 133, 219, 0.22);
-  --band-accent: #86a7ef;
+  --band-fill: rgba(51, 78, 122, 0.08);
+  --band-line: rgba(91, 133, 219, 0.18);
+  --band-accent: #5a7fbf;
 }
 
 .band-brief {
@@ -85,72 +76,51 @@
 }
 
 .action-band--contact {
-  --band-fill:
-    radial-gradient(circle at 16% 28%, rgba(88, 191, 227, 0.16), transparent 22%),
-    linear-gradient(90deg, rgba(11, 43, 67, 0.18), rgba(31, 102, 136, 0.08));
-  --band-accent: #58bfe3;
+  --band-fill: rgba(88, 191, 227, 0.08);
+  --band-accent: #3a8bc2;
 }
 
 .action-band--support {
-  --band-fill:
-    radial-gradient(circle at 86% 30%, rgba(242, 164, 58, 0.16), transparent 22%),
-    linear-gradient(90deg, rgba(56, 32, 6, 0.16), rgba(194, 146, 34, 0.08));
-  --band-accent: #f4b757;
+  --band-fill: rgba(242, 164, 58, 0.06);
+  --band-accent: #c48a2a;
 }
 
 .action-band--engage {
-  --band-fill:
-    radial-gradient(circle at 16% 30%, rgba(67, 195, 179, 0.16), transparent 22%),
-    linear-gradient(90deg, rgba(8, 49, 54, 0.16), rgba(30, 129, 121, 0.08));
-  --band-accent: #43c3b3;
+  --band-fill: rgba(67, 195, 179, 0.06);
+  --band-accent: #2a9d8f;
 }
 
 :root[data-theme='light'] .band-ocean {
-  --band-fill:
-    radial-gradient(circle at 12% 24%, rgba(88, 191, 227, 0.18), transparent 22%),
-    linear-gradient(90deg, rgba(229, 241, 248, 0.74), rgba(236, 248, 247, 0.56));
-  --band-line: rgba(88, 191, 227, 0.22);
+  --band-fill: rgba(88, 191, 227, 0.1);
+  --band-line: rgba(88, 191, 227, 0.2);
 }
 
 :root[data-theme='light'] .band-neutral {
-  --band-fill:
-    radial-gradient(circle at 86% 26%, rgba(230, 161, 66, 0.14), transparent 22%),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.66), rgba(248, 250, 251, 0.52));
+  --band-fill: rgba(240, 238, 235, 0.6);
   --band-line: rgba(17, 37, 60, 0.08);
-  --band-accent: #c67b1d;
+  --band-accent: #6b5a45;
 }
 
 :root[data-theme='light'] .band-sun {
-  --band-fill:
-    radial-gradient(circle at 84% 28%, rgba(242, 164, 58, 0.18), transparent 22%),
-    linear-gradient(90deg, rgba(255, 247, 227, 0.72), rgba(255, 251, 240, 0.54));
-  --band-line: rgba(198, 123, 29, 0.18);
-  --band-accent: #c67b1d;
+  --band-fill: rgba(242, 164, 58, 0.08);
+  --band-line: rgba(198, 123, 29, 0.15);
+  --band-accent: #a06b1a;
 }
 
 :root[data-theme='light'] .band-emerald {
-  --band-fill:
-    radial-gradient(circle at 14% 30%, rgba(67, 195, 179, 0.18), transparent 22%),
-    linear-gradient(90deg, rgba(236, 250, 245, 0.72), rgba(244, 252, 249, 0.54));
-  --band-line: rgba(15, 143, 136, 0.18);
+  --band-fill: rgba(67, 195, 179, 0.08);
+  --band-line: rgba(15, 143, 136, 0.15);
   --band-accent: #0f8f88;
 }
 
 :root[data-theme='light'] .band-deep {
-  --band-fill:
-    radial-gradient(circle at 84% 34%, rgba(91, 133, 219, 0.14), transparent 24%),
-    linear-gradient(90deg, rgba(238, 243, 255, 0.74), rgba(246, 248, 252, 0.56));
-  --band-line: rgba(91, 133, 219, 0.16);
-  --band-accent: #5b85db;
+  --band-fill: rgba(91, 133, 219, 0.08);
+  --band-line: rgba(91, 133, 219, 0.15);
+  --band-accent: #4a6eb5;
 }
 
 :root[data-theme='light'] .band-brief {
-  --band-fill:
-    linear-gradient(
-      90deg,
-      rgba(255, 255, 255, 0.68),
-      rgba(248, 250, 251, 0.5)
-    );
+  --band-fill: rgba(248, 248, 248, 0.7);
   --band-line: rgba(17, 37, 60, 0.08);
 }
 
@@ -259,6 +229,22 @@
   width: 18px;
   height: 18px;
   fill: currentColor;
+}
+
+.hero-meeting {
+  display: flex;
+  gap: 8px;
+  margin-top: 24px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.95rem;
+  color: var(--page-body);
+}
+
+.hero-meeting strong {
+  color: var(--page-accent);
 }
 
 .primary-button {
@@ -687,6 +673,73 @@
   text-transform: uppercase;
 }
 
+.goal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.goal-title {
+  color: var(--page-ink);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.goal-description,
+.rule-description {
+  margin: 0;
+  color: var(--page-body);
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.rule-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-width: 720px;
+}
+
+.rule-item {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 14px;
+  padding: 20px 0;
+  border-top: 1px solid var(--page-divider);
+  align-items: start;
+}
+
+.rule-item:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.rule-index {
+  color: var(--page-accent);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.rule-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rule-title {
+  color: var(--page-ink);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
 .notice-copy h3,
 .chapter-entry h3,
 .policy-group h3 {
@@ -977,7 +1030,7 @@
 }
 
 .chapter-event-bullets li::before {
-  content: '— ';
+  content: '• ';
   color: var(--entry-accent);
   font-weight: 700;
 }
@@ -991,9 +1044,12 @@
 
 .about-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(240px, 0.8fr);
   gap: 26px;
   align-items: start;
+}
+
+.about-layout:has(.about-sidepanels) {
+  grid-template-columns: minmax(0, 1.2fr) minmax(240px, 0.8fr);
 }
 
 .narrative-block {
@@ -1029,6 +1085,83 @@
   line-height: 1.68;
 }
 
+.focus-icon {
+  margin-right: 6px;
+}
+
+[dir='rtl'] .focus-icon {
+  margin-right: 0;
+  margin-left: 6px;
+}
+
+.focus-areas-section {
+  margin-top: 40px;
+}
+
+.focus-areas-title {
+  margin: 0 0 20px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--page-ink);
+}
+
+.focus-areas-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+}
+
+@media (max-width: 900px) {
+  .focus-areas-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .focus-areas-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 400px) {
+  .focus-areas-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.focus-area-card {
+  padding: 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--page-border);
+}
+
+.focus-area-icon {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.focus-area-icon svg {
+  width: 28px;
+  height: 28px;
+  stroke: var(--page-accent);
+}
+
+.focus-area-name {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--page-ink);
+  margin-bottom: 4px;
+}
+
+.focus-area-description {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--page-body);
+  line-height: 1.45;
+}
+
 .identity-list {
   display: grid;
   gap: 0;
@@ -1051,11 +1184,12 @@
 
 .goal-list {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 28px;
+  grid-template-columns: 1fr;
+  gap: 0;
   margin: 0;
   padding: 0;
   list-style: none;
+  max-width: 720px;
 }
 
 .goal-item {

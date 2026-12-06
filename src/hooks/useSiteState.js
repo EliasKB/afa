@@ -89,14 +89,15 @@ function getPathForTarget(targetId) {
 }
 
 export function useSiteState(initialSections) {
-  const [language, setLanguage] = useState('en');
-  const [theme, setTheme] = useState('dark');
+  const [language, setLanguage] = useState('sv');
+  const [theme, setTheme] = useState('light');
   const [menuOpen, setMenuOpen] = useState(false);
   const [revealedSections, setRevealedSections] = useState(initialSections);
   const [currentPage, setCurrentPage] = useState(() => getCurrentPage(window.location.pathname));
 
   useEffect(() => {
     document.documentElement.lang = language;
+    document.documentElement.dir = language === 'fa' ? 'rtl' : 'ltr';
   }, [language]);
 
   useEffect(() => {
@@ -183,8 +184,7 @@ export function useSiteState(initialSections) {
     setLanguage,
     setMenuOpen,
     setRevealedSections,
+    setTheme,
     theme,
-    toggleLanguage: () => setLanguage((current) => (current === 'sv' ? 'en' : 'sv')),
-    toggleTheme: () => setTheme((current) => (current === 'dark' ? 'light' : 'dark')),
   };
 }

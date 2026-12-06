@@ -12,6 +12,7 @@ import { HeroSection } from './components/sections/HeroSection';
 import { NewsSection } from './components/sections/NewsSection';
 import { PolicySection } from './components/sections/PolicySection';
 import { PurposeSection } from './components/sections/PurposeSection';
+import { ScrollToTop } from './components/shared/ScrollToTop';
 import { siteContent } from './content/siteContent';
 import {
   defaultVisibleSections,
@@ -140,6 +141,8 @@ function App() {
         content={content.footer}
         onNavigate={navigateTo}
       />
+
+      <ScrollToTop />
     </div>
   );
 }

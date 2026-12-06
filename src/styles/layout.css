@@ -683,3 +683,52 @@
   width: 17px;
   height: 17px;
 }
+
+/* Scroll to top button */
+.scroll-to-top {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--page-border);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--page-panel-strong) 92%, transparent);
+  color: var(--page-accent);
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
+  animation: scroll-top-fade-in 200ms ease;
+}
+
+.scroll-to-top:hover {
+  transform: translateY(-3px);
+  background: color-mix(in srgb, var(--page-accent) 14%, var(--page-panel-strong));
+  border-color: color-mix(in srgb, var(--page-accent) 50%, var(--page-border));
+}
+
+.scroll-to-top svg {
+  width: 22px;
+  height: 22px;
+}
+
+@keyframes scroll-top-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+:root[dir='rtl'] .scroll-to-top {
+  right: auto;
+  left: 28px;
+}
